@@ -6,9 +6,9 @@
 
 [Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
 
-[Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
-
 [Timeline Component](https://github.com/SoftStackFactory/reboot/wiki/Timeline-Component)
+
+[Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
 
 [Wizard](https://github.com/SoftStackFactory/reboot/wiki/Wizard)
 
