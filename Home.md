@@ -4,10 +4,10 @@
 
 ## Table of Contents: 
 
-[Validation](#headers)  
-[Timeline Component](#emphasis)  
-[Chart](#emphasis)
-
+[Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
+[Timeline Component](https://github.com/SoftStackFactory/reboot/wiki/Timeline-Component)
+[Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
+[Wizard](https://github.com/SoftStackFactory/reboot/wiki/Wizard)
 
 <a name="markdown"/>
 
