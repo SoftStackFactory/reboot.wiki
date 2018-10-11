@@ -1,1 +1,1 @@
-< Back to home
+[Back to home](https://github.com/SoftStackFactory/reboot/wiki)
