@@ -4,11 +4,11 @@
 
 ## Table of Contents: 
 
+[Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
+
 [Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
 
 [Timeline Component](https://github.com/SoftStackFactory/reboot/wiki/Timeline-Component)
-
-[Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
 
 [Wizard](https://github.com/SoftStackFactory/reboot/wiki/Wizard)
 
