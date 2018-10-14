@@ -1,2 +1,1 @@
-Add information about app navigation flow.
-
+https://ibb.co/dBEMy0
