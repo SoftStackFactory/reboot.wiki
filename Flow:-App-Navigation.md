@@ -1,3 +1,1 @@
-
-
-![](https://ibb.co/dBEMy0)
+https://ibb.co/dBEMy0
