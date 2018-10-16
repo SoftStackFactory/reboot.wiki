@@ -1,1 +1,1 @@
-Add information about user creation flow.
+![user flow](https://ibb.co/gR4E30)
