@@ -1,1 +1,1 @@
-![user flow](https://ibb.co/gR4E30)
+<a href="https://ibb.co/gR4E30"><img src="https://thumb.ibb.co/gR4E30/reboot-new-user-flow.jpg" alt="reboot-new-user-flow" border="0" /></a>
