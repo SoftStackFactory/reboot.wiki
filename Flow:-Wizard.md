@@ -1,1 +1,1 @@
-Add information about wizard flow.
+https://ibb.co/jYMeGL
