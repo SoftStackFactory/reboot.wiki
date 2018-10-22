@@ -1,1 +1,1 @@
-![](https://ibb.co/jYMeGL)Add information about wizard flow.
+https://ibb.co/jYMeGL
