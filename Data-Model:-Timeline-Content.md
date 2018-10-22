@@ -17,7 +17,7 @@ For the main section titles, the itemExpand boolean is so that the user can expa
 For the children, the very last children of the content (meaning that that item has an empty array for the children property) is the to do items for the timeline. The checkmark boolean is always true for the last children. 
 
 Example:
-
+```
 public list = [
     {
       title: 'Getting Out',
@@ -96,3 +96,4 @@ public list = [
       children: []
     }
   ];
+```
