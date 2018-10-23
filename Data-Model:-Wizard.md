@@ -15,13 +15,13 @@ The data for the questionnaire will be in an object. There will be a total of 10
 
 3) **separationDate:** 
 
-- data type: Number/Date
+- data type: Date
 
 - required: true
 
 4) **disabilityStatus:** 
 
-- data type: boolean/ String?
+- data type: String
 
 - required: true
 
@@ -33,19 +33,19 @@ The data for the questionnaire will be in an object. There will be a total of 10
 
 6) **employmentStatus:** 
 
-- data type: boolean/String?
+- data type: String?
 
 - required: true
 
 7) **lastEmployed:** 
 
-- data type: Number/Date
+- data type: Date
 
 - required: Optional/Conditional
 
-8) **marriageStatus:** 
+8) **maritalStatus:** 
 
-- data type: boolean/ String?
+- data type: String
 
 - required: true
 
