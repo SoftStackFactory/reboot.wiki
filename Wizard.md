@@ -3,6 +3,7 @@
 The wizard is divided into two main section: the demo slides and the form or questionnaire slides. The wizard page is wrapped by the slide component by ionic called *ion-slides*. More information on *ion-slides* can be found on ionic's documentation: https://ionicframework.com/docs/api/components/slides/Slides/. The form validation was accomplished using FormBuilder from angular forms. This builder allows the form validation logic to be on the wizard class.
 
 ### Ion-slide
+------
 The main functionality of the wizard slide is the ability to swipe to a 'different' page by using ionic's *ion-slides* component. 
 #### Set up ion-slide
 First we use ViewChild to get the functionality of our `<ion-slides>` element by using ` @ViewChild(Slides) slides: Slides;` and importing `ViewChild` from `angular/core`. This sets "slide" as a global variable that we can use throughout our class. 
@@ -33,6 +34,7 @@ This observable is used with our formGroup name and is called when the form turn
 Inside here we have our logic that checks if our form is valid, and if true it makes the property for `slides.lockSwipeToNext()` false to enable the user to move to the next slide.
 
 ### FormBuilder
+------
 FormBuilder allows us to have interactive forms to create conditional validation, and it provides a handset of properties to test our form.
 
 #### Set up FormBuilder
