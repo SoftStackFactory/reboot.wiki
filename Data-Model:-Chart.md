@@ -28,5 +28,5 @@ This data model  will have a relation to the user model. The relation will be cr
 So this is how the data is gonna flow through the app:
 
 1. User logs in and an HTTP Get request gathers the user's **ONE** array like the example above, and it is copied locally in a chart provider file.
-2. The chart component will get its data from the most recent entry in the array in chart Provider. That way the data will persist no matter what page you put the chart component on. Tricky stuff :open_mouth: 
+2. The chart component will get its data from the most recent entry in the array in chart Provider. That way the data will persist no matter what page you put the chart component on. Tricky stuff :open_mouth: :dancer: :dancer:
 3. The assessment page is where the user will update their life wheel. The range sliders will be ngmodeled to their own separate data array. When the user presses submit, that's when we will make the HTTP request to append this most recent data array to their array of data arrays, like the example above.
