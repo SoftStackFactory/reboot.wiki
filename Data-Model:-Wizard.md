@@ -1,6 +1,6 @@
 ## Data Model 
 The data for the questionnaire will be in an object. There will be a total of 10 properties that are obtained from the answers that the user inputs.
-#### Data Properties:
+### Data Properties:
 1) __branch:__ 
 
 - data type: String
@@ -61,7 +61,7 @@ The data for the questionnaire will be in an object. There will be a total of 10
  
 - required: true
 
-#### Data Source
+### Data Source
 To make the `UserData` object, the properties are set to the value of the `FormControl` value which is obtained from the `FormGroup`. (Discussed in the Wizard Documentation).
 
 The value property gives us the value of the FormControl once the input is valid.
