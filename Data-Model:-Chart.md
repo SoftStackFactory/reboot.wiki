@@ -1,4 +1,3 @@
-# Data Model: Chart
 
 ## What the model will look like:
 
