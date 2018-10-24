@@ -32,5 +32,5 @@ The wizard will gather additional data about the user after registering and add 
 ## Profile page data view
 The Profile page should display almost all of the available data from the User model. The displayed data won't exactly match the User model because the password will not be displayed in the profile, and for conditional portions of data such as "serviceDisability" and "disabilityRating", a disability rating won't apply if no service disability exists.
 
-## Profile Edit
+## Profile edit
 The Profile page will allow editing of the data property values if changes are needed. These can be performed per individual property using patch requests.
