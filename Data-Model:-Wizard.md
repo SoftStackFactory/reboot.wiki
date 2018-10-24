@@ -57,7 +57,7 @@ The data for the questionnaire will be in an object. There will be a total of 10
 
 10) **MOS:** 
 
-- data type: Number
+- data type: string
  
 - required: true
 
