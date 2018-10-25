@@ -18,82 +18,37 @@ For the children, the very last children of the content (meaning that that item 
 
 Example:
 ```
-public list = [
-    {
-      title: 'Getting Out',
-      checkmark: false,
-      itemExpand: false,
-      dot: true,
-      children: [
+timeline = 
+{
+    lastModified: date,
+    content: array =
+    [
         {
-          title: 'Understanding the process of separating',
-          checkmark: false,
-          children: [
-            {
-              title: 'Find out your separation date',
-              checkmark: true,
-              children: []
-            },
-            {
-              title: 'Complete Pre-Separation Counseling',
-              checkmark: true,
-              children: []
-            }
-          ]
+            title: 'Getting Out',
+            itemExpand: false,
+            dot: true,
+            children: [
+                {
+                    title: 'Understanding the process of separating',
+                    children: [
+                        {
+                            title: 'Find out your separation date',
+                            checkmark: true,
+                            completed: false,
+                            children: []
+                        }
+                    ]
+                }
+            ]
         },
         {
-          title: 'Completing my paperwork',
-          checkmark: false,
-          children: [
-            {
-              title: 'Prepare a criterion-based Individual Transition Plan (ITP)',
-              checkmark: true,
-              children: []
-            },
-            {
-              title: 'Complete a Continuum of Military Service Opportunity Counseling (Required Active Component Only)',
-              checkmark: true,
-              children: []
-            }
-          ]
+            title: 'Putting down roots',
+            itemExpand: false,
+            dot: true,
+            children: []
         }
-      ]
-    },
-    {
-      title: 'Starting Up',
-      checkmark: false,
-      itemExpand: false,
-      dot: true,
-      children: [
-        {
-          title: 'Find something to do',
-          children: [
-            {
-              title: 'Go to Career Center',
-              checkmark: true,
-              children: []
-            }
-          ]
-        },
-        {
-          title: 'Balancing finances',
-          checkmark: false,
-          children: [
-            {
-              title: 'Open a savings account',
-              checkmark: true,
-              children: []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      title: 'Reinventing myself',
-      checkmark: false,
-      itemExpand: false,
-      dot: true,
-      children: []
-    }
-  ];
+    ]
+}
+
+
 ```
