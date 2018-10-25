@@ -1,4 +1,11 @@
-The data model for the timeline content is formatted into an array. 
+The data model for the timeline content is formatted into an object with the first properties being about the timeline and the last property being an array.
+
+The properties pertaining to the timeline are:
+* lastModified (date)
+*  
+
+
+For the array: 
 
 The main title of the sections for the timeline content have the following properties: 
 * title (string)
@@ -20,32 +27,26 @@ Example:
 ```
 timeline = 
 {
-    lastModified: date,
-    content: array =
+    "lastModified": date,
+    "content": array =
     [
         {
-            title: 'Getting Out',
-            itemExpand: false,
-            dot: true,
-            children: [
+            "title": 'Getting Out',
+            "itemExpand": "false",
+            "dot": "true",
+            "children": [
                 {
-                    title: 'Understanding the process of separating',
-                    children: [
+                    "title": 'Understanding the process of separating',
+                    "children": [
                         {
-                            title: 'Find out your separation date',
-                            checkmark: true,
-                            completed: false,
-                            children: []
+                            "title": 'Find out your separation date',
+                            "checkmark": "true",
+                            "completed": "false",
+                            "children": []
                         }
                     ]
                 }
             ]
-        },
-        {
-            title: 'Putting down roots',
-            itemExpand: false,
-            dot: true,
-            children: []
         }
     ]
 }
