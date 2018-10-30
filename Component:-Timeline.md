@@ -1,5 +1,3 @@
-# Documentation for Timeline Component
-
 **Ng-template**: ng-template directive represents an angular template that is used when we want to define any template and inject it into the DOM. 
 
 **Ng-container**: The Angular <ng-container> is a grouping element that doesn't interfere with styles or layout because Angular does not put it in the DOM.
