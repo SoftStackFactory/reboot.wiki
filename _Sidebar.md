@@ -1,7 +1,7 @@
   * [Home](https://github.com/SoftStackFactory/reboot/wiki)
   * **Components**
-    * [Component: Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
-    * [Component: Timeline](https://github.com/SoftStackFactory/reboot/wiki/Timeline-Component)
+    * [Component: Chart](https://github.com/SoftStackFactory/reboot/wiki/Component:-Charts)
+    * [Component: Timeline](https://github.com/SoftStackFactory/reboot/wiki/Component:-Timeline)
   * **Data Models**
     * [Data Model: Chart](https://github.com/SoftStackFactory/reboot/wiki/Data-Model:-Chart)
     * [Data Model: Profile](https://github.com/SoftStackFactory/reboot/wiki/Data-Model:-Profile)
