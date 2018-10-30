@@ -1,16 +1,7 @@
 # Reboot
 
-<a name="toc"/>
+Reboot is an ionic application that assists verterans reintegrate into civilian life by assisting them and providing information and resources along the way.
 
-## Table of Contents: 
-
-[Chart](https://github.com/SoftStackFactory/reboot/wiki/Charts)
-
-[Timeline Component](https://github.com/SoftStackFactory/reboot/wiki/Timeline-Component)
-
-[Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
-
-[Wizard](https://github.com/SoftStackFactory/reboot/wiki/Wizard)
 
 <a name="markdown"/>
 
