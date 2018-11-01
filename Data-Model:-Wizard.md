@@ -83,7 +83,7 @@ onSubmit() {
       militaryRank: this.thirdForm.value.rank,
       MOS: this.thirdForm.value.MOS
     }
-   this._user.putData(useData)
+   this._user.putData(userData)
       .subscribe(data =>{
          }) 
 }
