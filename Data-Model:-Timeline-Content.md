@@ -12,6 +12,7 @@ The main title of the sections for the timeline content have the following prope
 * checkmark (boolean)
 * itemExpand (boolean)
 * dot (boolean)
+* topLevel (boolean) - to isolate styling 
 * children (array)
 
 The children of each section determines the content for that section. The children have the following properties: 
