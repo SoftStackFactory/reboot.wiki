@@ -5,8 +5,19 @@ The model for the chart data will be an object that looks like this:
 
 ```
 {
-  "Date": "mm/dd/yyyy",
-  "Data": "[8, 2, 5, 10, 3, 5, 6, 8]"
+    "date": "YYYY-MM-DD",
+    "data": {
+      "Career": 6,
+      "Finance": 8,
+      "Personal Growth": 9,
+      "Health": 10,
+      "Family": 4,
+      "Relationships": 5,
+      "Social Life": 7,
+      "Attitude": 4
+    },
+    "id": "string",
+    "appUserId": "string"  
 }
 ```
 
@@ -19,5 +30,6 @@ This data model  will have a relation to the user model. The relation will be cr
 So this is how the data is gonna flow through the app:
 
 1. User logs in and an HTTP Get request gathers the user's array of charts, like the example above, and it is copied locally in a chart provider file.
-2. The chart component will get its data from the most recent entry in the array in chart Provider. That way the data will persist no matter what page you put the chart component on. Tricky stuff :open_mouth: :dancer: :dancer:
-3. The assessment page is where the user will update their life wheel. The range sliders will be ngmodeled to their own separate data array. When the user presses submit, that's when we will make the HTTP request to post this data array to the backend.
+2. User goes to the self assessment page to complete their most recent assessment. Upon hitting submit the most recent assessment is submitted to the back end. 
+3. User is then routed to the Resources page where the lowest score is provided with a chart of the most recent assessment.
+4. History of the user's assessments can be found in the History page.
