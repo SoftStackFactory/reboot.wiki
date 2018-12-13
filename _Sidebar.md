@@ -3,7 +3,7 @@
     * [Component: Chart](https://github.com/SoftStackFactory/reboot/wiki/Component:-Charts)
     * [Component: Timeline](https://github.com/SoftStackFactory/reboot/wiki/Component:-Timeline)
     * [Component: News Widget] (https://github.com/SoftStackFactory/reboot/wiki/Component:-News-Widget)
-  * **Data Models**
+   **Data Models**
     * [Data Model: Chart](https://github.com/SoftStackFactory/reboot/wiki/Data-Model:-Chart)
     * [Data Model: Profile](https://github.com/SoftStackFactory/reboot/wiki/Data-Model:-Profile)
     * [Data Model: Timeline](https://github.com/SoftStackFactory/reboot/wiki/Data-Model:-Timeline-Content)
