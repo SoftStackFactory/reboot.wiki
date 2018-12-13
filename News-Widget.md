@@ -2,7 +2,7 @@
 The News Widget is a component that makes an api request to an RSS feed of Veterans Affairs news and retrieves/formats the data for display.  It is a small widget included in the Dashboard page, designed to display a preview of the most recent news article from the RSS feed as well as a link to view the full article and a link to view the News Page with more articles.  The News Page is just a page with a list of the previews of the 20 most recent articles from the feed.
 
 # Getting data from the RSS feed
-The component uses the RSS provider to get the xml file and parse it into JSON.  The variables:  
+The RSS provider makes an api call to an online RSS to JSON converter (www.rss2json.com) to get the chosen xml file and parse it into JSON.  The variables:  
 
     const RSS_URL: any = '';
     const API: any = '';
