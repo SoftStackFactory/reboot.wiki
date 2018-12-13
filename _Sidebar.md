@@ -13,5 +13,6 @@
     * [Flow: User Creation](https://github.com/SoftStackFactory/reboot/wiki/Flow:-User-Creation)
     * [Flow: Existing User](https://github.com/SoftStackFactory/reboot/wiki/Flow:-Existing-User)
     * [Flow: Wizard](https://github.com/SoftStackFactory/reboot/wiki/Flow:-Wizard)
+  * [Resources](https://github.com/SoftStackFactory/reboot/wiki/Resources)
   * [Validation](https://github.com/SoftStackFactory/reboot/wiki/Validation)
   * [Wizard](https://github.com/SoftStackFactory/reboot/wiki/Wizard)
