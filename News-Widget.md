@@ -20,3 +20,5 @@ The order of the articles were oldest to newest, so the 'order_dir' had to be se
 
 # Parsing the Data into Format-able Content
 In the component's .ts file, the getData() function uses the .subscribe method to get the data from the api and iterates through each object, formatting the data we need to display.  Because the summary that is returned from the api includes the text content, reference link, and picture as one variable, the information is parsed and created as separate variables for formatting purposes.
+
+rss2json.com may not be up forever, so the functionality is dependent on if the server is still working. The rss feed chosen (My Health Vet) has not been updated for months so we may want to replace the feed with something more active.  However, the Veterans Affairs website does not provide any worthy rss feeds that are still regularly updated.
