@@ -13,12 +13,13 @@ The main title of the sections for the timeline content have the following prope
 * itemExpand (boolean)
 * dot (boolean)
 * topLevel (boolean) - to isolate styling 
+* areAllStepsCompleted (boolean) - conditional property assigned during trackProgress function (see component wiki) for visual user feedback upon completion of category
 * children (array)
 
 The children of each section determines the content for that section. The children have the following properties: 
 * title (string)
-* checkmark (boolean)
-* children (array)
+* checkmark (boolean) - only children of children have checkmarks (to-do items)
+* children (array) - this is where the to-do items live
 
 For the main section titles, the itemExpand boolean is so that the user can expand that section. The dot is for the blue dot on the left of each title. The checkmark boolean is always false for the title.
 
@@ -35,9 +36,12 @@ timeline =
             "title": 'Getting Out',
             "itemExpand": "false",
             "dot": "true",
+            "topLevel": "true",
+            "areAllStepsCompleted": "false",
             "children": [
                 {
                     "title": 'Understanding the process of separating',
+                    "checkmark": "false",
                     "children": [
                         {
                             "title": 'Find out your separation date',
