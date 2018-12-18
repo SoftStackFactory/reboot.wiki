@@ -14,11 +14,36 @@ We are passing data using implicit context.
 
 **Implicit context**: When angular creates template by calling createEmbeddedView it can also pass context that will be used inside ng-template. Using the key $implicit in the context object will set its value as default. 
 
+Interface used to define parent, child, and child of child. Reduces chance for errors when client adds/updates timeline material:
 
+interface IGrandChild {
+  title: string,
+  checkmark: boolean,
+  completed: boolean,
+  children?: any[]
+}
+
+interface IChild {
+  title: string,
+  checkmark: boolean,
+  children: IGrandChild[]
+}
+
+interface IParent {
+  title: string,
+  checkmark: boolean,
+  itemExpand: boolean,
+  dot: boolean,
+  topLevel: boolean,
+  areAllStepsCompleted: boolean,
+  children: IChild[]
+}
 
 The data model for the list is a recursive list with the properties: 
 * Title - title of the item
-* Checkmark - only the to-do items (last children) get checkmarks
+* topLevel - indicates main section header, necessary for targeted styling
+* areAllStepsCompleted - assigned only to topLevel (IParent) headers for returning completion values of to-do items (see IGrandChild.complete)
+* Checkmark - only the to-do items (last children (IGrandChild) get checkmarks
 * Children - the to-do items do not have children
-* itemExpand - only main headers can be expanded
+* itemExpand - only main headers (IParent) and subtitles (IChild) can be expanded
 
