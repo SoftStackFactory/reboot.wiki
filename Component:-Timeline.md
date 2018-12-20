@@ -39,6 +39,11 @@ interface IParent {
   children: IChild[]
 }
 
+Verifying and saving data (GET, POST, PUT)
+* Upon initialization of the timeline page, hasTimeline() is called. Within this function, a boolean is pre-defined as false, and calls getTimeline() from the provider - this is where the GET happens. It verifies if any timeline data has been previously saved - if data exists, the boolean is then set to "true" by the function.
+* 
+
+--SEE "DATA MODEL: TIMELINE" WIKI FOR MORE DETAILS--
 The data model for the list is a recursive list with the properties: 
 * Title - title of the item
 * topLevel - indicates main section header, necessary for targeted styling
